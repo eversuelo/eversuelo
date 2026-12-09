@@ -54,7 +54,7 @@ everardo@torres:~$ ./hack --target github-profile
 
 I run the infrastructure of a **production B2B SaaS** that files with U.S. customs: **Azure / AKS**, **Terraform**, **Cloudflare**, and the message brokers in between (**IBM MQ, RabbitMQ**). I got there the long way — two years as a **full stack developer** on the same platform (**Node.js / TypeScript**, MongoDB, PostgreSQL, Redis) before becoming the company's **first DevOps engineer**.
 
-That background is the point: I've written the services I now operate. I've shipped pipelines that move **CSV / XLSX / EDI** between systems, debugged message-flow failures end to end, and rehearsed risky changes in a lab before touching production. On the side I'm finishing a thesis on **AI agent harnesses** (memory, ADRs, MCP).
+That background is the point: I've written the services I now operate. I've shipped pipelines that move **CSV / XLSX / EDI** between systems, debugged message-flow failures end to end, and rehearsed risky changes in a lab before touching production. On the side I'm finishing my undergraduate thesis, a **model-agnostic agentic harness** (memory, ADRs, MCP), following **Design Science Research**.
 
 ```text
 $ cat ~/.ops/principles
@@ -118,6 +118,8 @@ $ cat ~/.ops/principles
 ![Clean Arch · DDD · TDD](https://img.shields.io/badge/Clean_Arch_%C2%B7_DDD_%C2%B7_TDD-0d1117?style=flat-square)
 ![Reversible migrations](https://img.shields.io/badge/Reversible_migrations-0d1117?style=flat-square)
 ![Compliance evidence · SCF](https://img.shields.io/badge/Compliance_evidence_%C2%B7_SCF-0d1117?style=flat-square)
+![MFA · Auth0](https://img.shields.io/badge/MFA_%C2%B7_Auth0-0d1117?style=flat-square&logo=auth0&logoColor=00ff41)
+![Endpoint patching](https://img.shields.io/badge/Endpoint_patching-0d1117?style=flat-square)
 
 ```text
 $ cat learning.txt   # never enough time
